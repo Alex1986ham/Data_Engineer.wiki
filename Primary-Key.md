@@ -1,0 +1,1 @@
+A primary key can be made out of the partition key and a further clusturing column. 
