@@ -8,3 +8,7 @@ So Amazon Redshif is a cloud-managed, column- oriented, MPP database.
 
 Other products like Redshift are Teradata, Aster, Oracle ExaData and Azure SQL.
 
+
+
+- The total number of nodes in a Redshift cluster is equal to: The number of AWS EC" instances used in the cluster.
+- Each slice in a Redshift cluster is: At least 1 CPU with dedicated storage and memory for the slice.
