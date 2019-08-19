@@ -2,6 +2,8 @@
 2. Connect to Ubuntu instance via SSH with PuTTY
 3. Add GUI options to Ubuntu
 4. Configure PuTTY to Tunnel RDP traffic
+8888
+private ip 00.00.00.00:3389
 5. Test with RDP
 
 *Link referenced:
